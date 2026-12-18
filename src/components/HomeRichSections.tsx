@@ -60,7 +60,7 @@ export function TrustHighlightsBar() {
             </span>
             <div>
               <p className="trust-bar-title">Doğrudan Usta İletişimi</p>
-              <p className="trust-bar-sub">Şaban ve Bahattin ile hızlı ön görüşme</p>
+              <p className="trust-bar-sub">Şaban Usta ve Bahattin Usta ile hızlı ön görüşme</p>
             </div>
           </div>
         </div>
@@ -376,7 +376,7 @@ export function WhySarigulSection() {
               <div className="why-point-card">
                 <h3 className="why-point-title">Doğrudan Usta İletişimi</h3>
                 <p className="why-point-desc">
-                  Çağrı merkezi olmadan doğrudan Şaban ve Bahattin ile görüşerek
+                  Çağrı merkezi olmadan doğrudan Şaban Usta ve Bahattin Usta ile görüşerek
                   aracınızın durumunu aktarabilirsiniz.
                 </p>
               </div>

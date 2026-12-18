@@ -89,6 +89,12 @@ export default function RootLayout({
       addressRegion: 'Antalya',
       addressCountry: 'TR',
     },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: 36.9767,
+      longitude: 30.622368,
+    },
+    hasMap: 'https://www.google.com/maps/search/?api=1&query=36.976700,30.622368',
     areaServed: {
       '@type': 'City',
       name: 'Antalya',

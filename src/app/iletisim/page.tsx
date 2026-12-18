@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'İletişim | 07 Sarıgül Truck Bus Otomotiv',
     description:
-      'Şaban ve Bahattin telefon numaraları, WhatsApp ve Döşemealtı Antalya servis adresi.',
+      'Şaban Usta ve Bahattin Usta telefon numaraları, WhatsApp ve Döşemealtı Antalya servis adresi.',
     images: [{ url: '/paylasim/arac.jpg', width: 1200, height: 630 }],
   },
 };
@@ -69,7 +69,7 @@ export default function IletisimPage() {
                   </p>
                   <a href={`tel:${phone.tel}`} className="btn btn-primary">
                     <IconPhone size={18} />
-                    <span>{phone.name}’ı Ara</span>
+                    <span>{phone.name}’yı Ara</span>
                   </a>
                 </div>
               ))}
@@ -119,6 +119,21 @@ export default function IletisimPage() {
                   <span>Google Haritalar’da Yol Tarifi Al</span>
                 </a>
               </div>
+            </div>
+
+            <div
+              className="info-card"
+              style={{ marginTop: 28, padding: 0, overflow: 'hidden' }}
+            >
+              <iframe
+                title="07 Sarıgül Truck Bus Otomotiv Konumu"
+                src="https://maps.google.com/maps?q=36.976700,30.622368&z=16&output=embed"
+                width="100%"
+                height="360"
+                style={{ border: 0, display: 'block' }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
             </div>
           </div>
         </div>

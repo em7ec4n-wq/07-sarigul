@@ -121,9 +121,16 @@ export interface SiteConfig {
 export const FULL_ADDRESS =
   'Yeşilbayır Mah. Akdeniz Blv. No: 113 BA Döşemealtı / Antalya';
 
-export const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-  FULL_ADDRESS
-)}`;
+export const MAP_COORDS = {
+  lat: 36.9767,
+  lng: 30.622368,
+  dms: '36°58\'36.1"N 30°37\'20.5"E',
+  plusCode: 'XJGC+MWH Döşemealtı, Antalya',
+};
+
+export const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${MAP_COORDS.lat.toFixed(
+  6
+)},${MAP_COORDS.lng.toFixed(6)}`;
 
 export const DEFAULT_SITE_CONFIG: SiteConfig = {
   brand: {
@@ -139,12 +146,12 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   contact: {
     phones: [
       {
-        name: 'Şaban',
+        name: 'Şaban Usta',
         display: '0537 995 31 41',
         tel: '+905379953141',
       },
       {
-        name: 'Bahattin',
+        name: 'Bahattin Usta',
         display: '0552 827 79 07',
         tel: '+905528277907',
       },
@@ -368,7 +375,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       id: 'faq-5',
       question: 'Nasıl iletişime geçebilirim?',
       answer:
-        "Şaban veya Bahattin'i telefonla arayabilir, WhatsApp üzerinden araç bilgilerinizi paylaşabilirsiniz.",
+        "Şaban Usta veya Bahattin Usta'yı telefonla arayabilir, WhatsApp üzerinden araç bilgilerinizi paylaşabilirsiniz.",
       status: 'yayinda',
     },
   ],

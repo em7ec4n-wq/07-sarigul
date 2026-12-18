@@ -107,8 +107,8 @@ export default function HakkimizdaPage() {
                   BA, Döşemealtı / Antalya
                 </li>
                 <li>
-                  <strong>İletişim:</strong> Şaban (0537 995 31 41) ve Bahattin
-                  (0552 827 79 07)
+                  <strong>İletişim:</strong> Şaban Usta (0537 995 31 41) ve
+                  Bahattin Usta (0552 827 79 07)
                 </li>
               </ul>
             </div>
