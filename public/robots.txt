@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /yonetim
 
-Sitemap: https://07sarigul.com/sitemap.xml
+Sitemap: https://07sarigulotomotiv.com/sitemap.xml

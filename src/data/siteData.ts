@@ -384,7 +384,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
     status: 'yayinda',
   },
   seo: {
-    siteUrl: 'https://07sarigul.com',
+    siteUrl: 'https://07sarigulotomotiv.com',
     homeTitle:
       'Mercedes Ağır Vasıta Elektrik ve Beyin Tamiri Antalya | 07 Sarıgül',
     homeDescription:
